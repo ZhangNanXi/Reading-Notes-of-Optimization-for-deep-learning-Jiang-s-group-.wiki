@@ -1,4 +1,4 @@
-#  Reading notes of optimization for deep learning Jiang's group 
+
 ## Chapter 1-3 Notes
 ### Lipschitz const on Neural networks
 Deep neural networks are known for being very sensitive to their input, and adversarial examples provide a good illustration of their lack of robustness  Indeed, a well-chosen small perturbation of the input image can mislead a neural network and significantly decrease its classification accuracy. One metric to assess the robustness of neural networks to small perturbations is the Lipschitz constant (see Definition 1), which upper bounds the relationship between input perturbation and output variation for a given distance.
